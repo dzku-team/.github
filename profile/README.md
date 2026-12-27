@@ -18,11 +18,23 @@ DZKU 品牌始于 2023 年。我们专注于历史模拟、沉浸式世界与 AI
 
 《纪世录》是一款处于 Pre-Alpha 阶段的历史模拟游戏，探索城市、势力与历史事件如何在一个相互关联、持续演化的世界中运行。
 
-![Historical 3D scene from DZKU's earlier work](screenshots/shot1.jpg)
+*Pre-alpha, in-development screenshots captured from a Windows player build on 27 December 2026.*
 
-*Above: a 3D historical battle scene from our earlier visualization work. Additional in-development screenshots will be published as the project matures.*
+![Strategic map — 194 CE scenario](screenshots/01-strategic-map.png)
 
-*上图为团队此前历史题材 3D 可视化作品画面；更多开发中截图将在项目成熟后陆续公开。*
+*Strategic map — 194 CE scenario*
+
+![Chenliu city overview](screenshots/02-chenliu-overview.png)
+
+*Chenliu city overview*
+
+![County governance](screenshots/06-county-governance.png)
+
+*County governance*
+
+![Character management](screenshots/08-character-management.png)
+
+*Character management*
 
 ## Focus Areas
 
